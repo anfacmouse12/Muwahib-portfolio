@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muwahib Mouse Jama | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: white;
+}
+
+header {
+    background: #111c32;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg,#0b1120,#172b49);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #38bdf8;
+    color: #0b1120;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+h2 {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 2;
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #17243a;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263b59;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills span {
+    padding: 15px 25px;
+    background: #17243a;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+}
+
+.contact p {
+    margin: 15px;
+    color: #cbd5e1;
+}
+
+footer {
+    background: #111c32;
+    padding: 25px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MUWAHIB.</div>
+
+    <nav>
+        <a href="#home">Hoyga</a>
+        <a href="#about">Aniga</a>
+        <a href="#education">Waxbarasho</a>
+        <a href="#achievements">Guulaha</a>
+        <a href="#skills">Xirfadaha</a>
+        <a href="#contact">Xiriir</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Ku soo dhawoow boggayga</h1>
+    <h1>Waxaan ahay <span>Muwahib Mouse Jama</span></h1>
+    <p>Arday Jaamacadeed | Faculty of Law | Computer Diploma</p>
+    <a href="#about" class="btn">Wax badan iga baro</a>
+</section>
+
+<section class="about" id="about">
+    <h2>Taariikh Nololeedkayga</h2>
+
+    <p>
+        Magacaygu waa Muwahib Mouse Jama.
+        Waxaan jiraa 20 sano. Waxaan ku dhashay,
+        ku koray kuna soo barbaaray magaalada Hargeysa,
+        halkaas oo aan ku soo qaatay waxbarashadayda.
+
+        Waxaan ahay qof jecel waxbarashada, aqoonta,
+        horumarinta naftiisa iyo barashada xirfado cusub.
+        Waxaan leeyahay himilooyin waaweyn oo aan doonayo
+        inaan mustaqbalka ku gaaro dadaal iyo karti.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Waxbarashadayda</h2>
+
+    <div class="info">
+
+        <div class="card">
+            <h3>Dugsiga Hoose</h3>
+            <p>Aadan Dhamac Diiriye Primary School</p>
+        </div>
+
+        <div class="card">
+            <h3>Dugsiga Sare</h3>
+            <p>Abuhurira Secondary School</p>
+        </div>
+
+        <div class="card">
+            <h3>Jaamacadda</h3>
+            <p>University of Hargeisa</p>
+            <p>Faculty of Law (Kulliyadda Sharciga)</p>
+            <p>Waxbarashadayda weli waan wadaa.</p>
+        </div>
+
+        <div class="card">
+            <h3>Diploma</h3>
+            <p>Diploma of Basic Computer</p>
+            <p>Tisqaad College</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="achievements">
+    <h2>Guulahayga</h2>
+
+    <div class="info">
+
+        <div class="card">
+            <h3>30-ka Juz ee Qur'aanka</h3>
+            <p>
+                Waxaan dhammaystiray 30-ka juz
+                ee Qur'aanka Kariimka ah sanadkii 2021.
+                Waa guul aan aad ugu faano.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Diploma of Basic Computer</h3>
+            <p>
+                Waxaan shahaadada Diploma of Basic
+                Computer ka qaatay Tisqaad College.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Waxyaabaha aan Xiiseeyo</h2>
+
+    <div class="skills">
+        <span>Waxbarashada</span>
+        <span>Aqoonta Sharciga</span>
+        <span>Computer Skills</span>
+        <span>Teknoolajiyadda</span>
+        <span>Akhriska</span>
+        <span>Cilmi-baarista</span>
+        <span>Horumarinta Nafta</span>
+        <span>Barashada Xirfado Cusub</span>
+    </div>
+</section>
+
+<section id="goal">
+    <h2>Himiladayda</h2>
+
+    <p style="color:#cbd5e1; line-height:2;">
+        Hadafkaygu waa inaan sii wato waxbarashadayda,
+        kobciyo aqoontayda iyo xirfadahayga, gaar ahaan
+        dhinaca sharciga, isla markaana aan noqdo qof
+        aqoon iyo karti leh oo bulshadiisa wax ku soo kordhiya.
+    </p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Ila Soo Xiriir</h2>
+
+    <p><strong>Magaca:</strong> Muwahib Mouse Jama</p>
+    <p><strong>Goobta:</strong> Hargeysa, Somaliland</p>
+    <p><strong>Telefoon:</strong> 0637739213</p>
+
+    <br>
+
+    <a class="btn"
+       href="https://wa.me/252637739213"
+       target="_blank">
+       WhatsApp igala soo xiriir
+    </a>
+
+    <br><br>
+
+    <p><strong>Email:</strong> muwahib mouse jam@gmail.com</p>
+    <p>Fadlan email-ka sax ka hor inta aan link laga dhigin.</p>
+</section>
+
+<footer>
+    <p>© 2026 Muwahib Mouse Jama.</p>
+    <p>Xuquuqda way dhowran tahay.</p>
+</footer>
+
+</body>
+</html>
